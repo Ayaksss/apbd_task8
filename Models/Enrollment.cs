@@ -1,0 +1,16 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace apbd_task8.Models;
+
+public class Enrollment
+{
+    [Key]
+    public int EnrollmentId { get; set; }
+    public int StudentId { get; set; }
+    public int CourseId { get; set; }
+    public DateOnly EnrolledAt { get; set; }
+    public string Status { get; set; } = null!;
+
+    public Student Student { get; set; } = null!;
+    public Course Course { get; set; } = null!;
+}
